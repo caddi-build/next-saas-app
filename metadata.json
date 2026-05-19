@@ -1,0 +1,10 @@
+{
+  "slug": "next-saas-app",
+  "name": "Next.js + Supabase SaaS Starter",
+  "description": "Next.js 15 + Supabase auth (email + OAuth-ready), protected dashboard, marketing landing.",
+  "framework": "next",
+  "tags": ["saas", "supabase", "auth", "next"],
+  "features": ["supabase-auth", "protected-routes", "dashboard", "signup-form", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/next-saas-app.png",
+  "githubRepo": "caddi-build/next-saas-app"
+}
